@@ -1,10 +1,10 @@
-**Flight Reservation System ✈️**
+# Flight Reservation System ✈️
 
 A simple Java Swing-based Flight Reservation System that allows both admins and users to manage flights and reservations.
 This project is beginner-friendly and demonstrates GUI programming, file handling, and array/ArrayList usage in Java.
 
-Features
-👨‍💼 Admin
+# Features
+👨‍💼 **Admin**
 
 Login with password (stored in password.txt)
 
@@ -16,7 +16,7 @@ Change admin password 🔑
 
 View all bookings
 
-👤 User
+👤 **User**
 
 View available flights
 
@@ -28,7 +28,7 @@ Print ticket details
 
 Data is stored persistently in files (flights.txt, password.txt)
 
-How It Works
+# How It Works
 
 On startup, the system asks whether you are Admin or User.
 
@@ -38,20 +38,20 @@ Flight data and user bookings are saved in flights.txt.
 
 The GUI is built using Java Swing.
 
-Requirements
+# Requirements
 
 Java 8 or higher
 
 Any IDE (IntelliJ, Eclipse, NetBeans) or run via terminal
 
-How to Run
-# Compile
+# How to Run
+**Compile**
 javac FlightReservationSystem.java
 
-# Run
+**Run**
 java FlightReservationSystem
 
-File Structure
+# File Structure
 
 FlightReservationSystem.java → Main program (GUI + logic)
 
